@@ -7,6 +7,7 @@ __all__ = ["InteractionFlag", "build_string_response", "TextComponent", "Thumbna
 
 class InteractionType(IntEnum):
     CHANNEL_MESSAGE_WITH_SOURCE = 4
+    DEFERRED_CHANNEL_MESSAGE_WITH_SOURCE = 5
 
 
 class InteractionFlag(IntEnum):

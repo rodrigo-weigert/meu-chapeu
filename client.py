@@ -77,6 +77,9 @@ class UserInteraction:
     username: str
     options: Dict[str, str]
 
+    async def edit_original_response(self, data: Dict[str, Any]) -> bool:
+        return await http_client.edit_original_response(self.id, self.token, data)
+
     async def respond(self, response: Dict[str, Any]) -> bool:
         return await http_client.respond_interaction(self.id, self.token, response)
 

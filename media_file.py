@@ -3,7 +3,6 @@ import opus
 from dataclasses import dataclass, field
 from typing import Callable, Iterator, Any
 from pathlib import Path
-from datetime import datetime
 
 
 @dataclass(frozen=True, kw_only=True)
@@ -11,11 +10,9 @@ class MediaFile:
     id: str
     file_path: Path
     title: str
-    thumbnail: str
+    thumbnail: str | None
     duration: int
-    views: int
-    likes: int | None
-    published_at: datetime
+    source: str
     link: str
     download: Callable[[], Any] = field(repr=False)
 
